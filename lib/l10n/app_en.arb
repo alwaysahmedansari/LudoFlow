@@ -1,0 +1,58 @@
+{
+  "appTitle": "LudoFlow",
+  "humans": "LOCAL PLAYERS",
+  "bots": "COMPUTER PLAYERS",
+  "play": "Enter the arena",
+  "settings": "Settings",
+  "themeSkin": "Theme / Skin",
+  "themeSubtitle": "Select app appearance mode",
+  "light": "Light",
+  "dark": "Dark",
+  "system": "System",
+  "hapticFeedback": "Haptic Feedback",
+  "hapticSubtitle": "Vibrate on dice, moves & taps",
+  "sound": "Sound",
+  "soundSubtitle": "Music and dice audio",
+  "on": "ON",
+  "off": "OFF",
+  "playerTakesFirst": "{playerName} wins the match!",
+  "@playerTakesFirst": {
+    "placeholders": {
+      "playerName": {
+        "type": "String"
+      }
+    }
+  },
+  "matchStandings": "Match results",
+  "rankLoss": "Loss",
+  "rankPosition": "#{rank}",
+  "@rankPosition": {
+    "placeholders": {
+      "rank": {
+        "type": "int"
+      }
+    }
+  },
+  "playerNameWithBot": "{playerName} (Bot)",
+  "@playerNameWithBot": {
+    "placeholders": {
+      "playerName": {
+        "type": "String"
+      }
+    }
+  },
+  "playAgain": "Play again",
+  "home": "Home",
+  "leaveGameTitle": "Leave Game?",
+  "leaveGameMessage": "Current match progress will be lost.",
+  "stay": "Stay",
+  "leave": "Leave",
+  "playerRed": "Red",
+  "playerGreen": "Green",
+  "playerYellow": "Yellow",
+  "playerBlue": "Blue",
+  "gameSetup": "Match setup",
+  "startGame": "Start match",
+  "colors": "Colors",
+  "players": "Players"
+}
